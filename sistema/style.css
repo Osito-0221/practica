@@ -1,0 +1,58 @@
+/* ======== ESTILO GENERAL DEL SISTEMA ======== */
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: "Poppins", sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* ======== CONTENEDOR DE FORMULARIOS ======== */
+.form-container, .design-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  padding: 40px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* ======== TÍTULOS ======== */
+h2 {
+  margin-bottom: 20px;
+}
+
+/* ======== CAMPOS DE TEXTO ======== */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* ======== BOTONES ======== */
+button {
+  background: #00a8ff;
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #4cd137;
+}
+
+/* ======== ENLACES ======== */
+a {
+  color: #63cdda;
+  text-decoration: none;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenido | Sistema Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ENCABEZADO PRINCIPAL -->
+  <header>
+    <h1>Sistema Web</h1>
+    <!-- Botón del menú lateral -->
+    <button id="menu-btn">☰</button>
+  </header>
+
+  <!-- BARRA LATERAL OCULTA -->
+  <nav id="sidebar" class="hidden">
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="../sistema/login.html">Login</a></li>
+      <li><a href="../sistema/registro.html">Registro</a></li>
+      <li><a href="../sistema/diseño.html">Diseño</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECCIÓN PRINCIPAL DE BIENVENIDA -->
+  <main>
+    <section class="welcome">
+      <h2>¡Bienvenido al Sistema!</h2>
+      <p>Gestiona tu cuenta, accede al sistema o explora las opciones de diseño.</p>
+      <a href="../sistema/login.html" class="btn">Entrar al sistema</a>
+    </section>
+  </main>
+
+  <!-- SCRIPT QUE CONTROLA EL MENÚ LATERAL -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const sidebar = document.getElementById('sidebar');
+    
+    // Muestra u oculta la barra lateral al hacer clic
+    menuBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
+
